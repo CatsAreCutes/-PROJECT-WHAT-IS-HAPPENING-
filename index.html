@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#100b20">
+  <title>WHAT IS HAPPENING?!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="What is happening home">W<span>!</span>H?!</a>
+    <div class="top-stats"><span>CHAOS <b id="chaos-number">0</b>%</span><span>EVENT <b id="event-count">0</b></span></div>
+    <button id="sound-toggle" class="small-button" aria-pressed="false">SOUND: OFF</button>
+  </header>
+  <main>
+    <section class="intro">
+      <div class="eyebrow">✦ TOTALLY NORMAL WEBSITE ✦</div>
+      <h1 id="headline">WHAT IS<br><span>HAPPENING?!</span></h1>
+      <p id="subtitle">Everything is under control. Probably.</p>
+      <div class="actions"><button id="start-button" class="primary">UNLEASH THE CHAOS <span>↗</span></button><button id="calm-button" class="secondary">CALM DOWN</button></div>
+    </section>
+    <section class="stage" id="stage" aria-label="Chaos playground">
+      <div class="stage-label"><span>LIVE CHAOS ZONE</span><span id="stage-status">WAITING...</span></div>
+      <div id="world" class="world">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="portal">?</div>
+        <div id="spawn-layer"></div>
+        <div class="stage-center" id="center-message">PRESS THE<br>BIG BUTTON</div>
+      </div>
+      <div class="ticker"><span id="ticker-text">BREAKING NEWS: NOTHING WEIRD IS HAPPENING.</span></div>
+    </section>
+    <section class="control-row">
+      <button class="action-tile" data-action="cat">🐈<span>SPAWN CAT</span></button>
+      <button class="action-tile" data-action="meteor">☄️<span>METEOR (CARTOON)</span></button>
+      <button class="action-tile" data-action="gravity">🪐<span>FLIP GRAVITY</span></button>
+      <button class="action-tile" data-action="confetti">🎉<span>CONFETTI</span></button>
+    </section>
+    <section class="feed-panel"><div class="feed-head"><h2>THE INCIDENT LOG</h2><span>100% UNRELIABLE</span></div><div id="event-log" aria-live="polite"><p class="log-entry">[SYSTEM] The website is behaving normally.</p></div></section>
+  </main>
+  <footer><span>WHAT IS HAPPENING?!</span><span>NO CATS WERE EMPLOYED. THEY JUST SHOWED UP.</span></footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>
